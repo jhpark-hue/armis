@@ -1,0 +1,452 @@
+/* AI ATENA 브랜드 폰트: Pretendard (로컬 파일) */
+@font-face {
+  font-family: "Pretendard";
+  src: url("/fonts/pretendard/Pretendard-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pretendard";
+  src: url("/fonts/pretendard/Pretendard-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pretendard";
+  src: url("/fonts/pretendard/Pretendard-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pretendard";
+  src: url("/fonts/pretendard/Pretendard-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pretendard";
+  src: url("/fonts/pretendard/Pretendard-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* AI ATENA 브랜드 시스템 - LIGHT MODE */
+:root {
+  --button-outline: rgba(0,0,0, .10);
+  --badge-outline: rgba(0,0,0, .05);
+
+  --opaque-button-border-intensity: -8;
+
+  /* hover/active 오버레이 */
+  --elevate-1: rgba(0,0,0, .03);
+  --elevate-2: rgba(0,0,0, .08);
+
+  /* 배경: #F8F9FA */
+  --background: 210 20% 98%;
+
+  /* 본문 텍스트: #1A1A2E 딥 네이비 */
+  --foreground: 240 28% 14%;
+
+  --border: 220 13% 91%;
+
+  --card: 0 0% 100%;
+
+  --card-foreground: 240 28% 14%;
+
+  --card-border: 220 13% 93%;
+
+  /* 사이드바: #1A1A2E 딥 네이비 */
+  --sidebar: 240 28% 14%;
+
+  --sidebar-foreground: 0 0% 97%;
+
+  --sidebar-border: 240 20% 20%;
+
+  /* 사이드바 Primary: #FF6A33 오렌지 */
+  --sidebar-primary: 16 100% 60%;
+
+  --sidebar-primary-foreground: 0 0% 100%;
+
+  /* 사이드바 Accent: 약간 밝은 네이비 (hover) */
+  --sidebar-accent: 240 22% 22%;
+
+  --sidebar-accent-foreground: 0 0% 97%;
+
+  --sidebar-ring: 16 100% 60%;
+
+  --popover: 0 0% 100%;
+
+  --popover-foreground: 240 28% 14%;
+
+  --popover-border: 220 13% 91%;
+
+  /* Primary: #FF6A33 AI ATENA 오렌지 */
+  --primary: 16 100% 60%;
+
+  --primary-foreground: 0 0% 100%;
+
+  --secondary: 220 14% 96%;
+
+  --secondary-foreground: 240 28% 14%;
+
+  --muted: 220 14% 96%;
+
+  --muted-foreground: 220 9% 46%;
+
+  /* Accent: #FFF0EA 연한 오렌지 */
+  --accent: 16 100% 96%;
+
+  --accent-foreground: 240 28% 14%;
+
+  --destructive: 0 84% 60%;
+
+  --destructive-foreground: 0 0% 100%;
+
+  --input: 220 13% 82%;
+  --ring: 16 100% 60%;
+
+  /* 차트 색상: 오렌지 계열 */
+  --chart-1: 16 100% 60%;
+  --chart-2: 240 28% 45%;
+  --chart-3: 145 65% 42%;
+  --chart-4: 35 90% 50%;
+  --chart-5: 280 70% 50%;
+
+  /* AI ATENA 브랜드 폰트 */
+  --font-sans: "Pretendard", -apple-system, BlinkMacSystemFont, "Noto Sans KR", "Malgun Gothic", "맑은 고딕", "Apple SD Gothic Neo", "Segoe UI", sans-serif;
+  --font-serif: Georgia, "Batang", "바탕", serif;
+  --font-mono: "JetBrains Mono", "D2Coding", "Consolas", "Monaco", "Courier New", monospace;
+  --font-brand: "Inter", "Pretendard", sans-serif;
+
+  /* 브랜드 그라디언트 */
+  --gradient-brand: linear-gradient(135deg, #FF6A33 0%, #FF8A5C 50%, #1A1A2E 100%);
+  --gradient-hero: linear-gradient(135deg, #1A1A2E 0%, #2D2D44 50%, #FF6A33 100%);
+  --gradient-cta: linear-gradient(135deg, #FF6A33 0%, #E0552A 100%);
+
+  --radius: .75rem;
+  --shadow-2xs: 0px 1px 2px 0px hsl(240 20% 12% / 0.05);
+  --shadow-xs: 0px 1px 3px 0px hsl(240 20% 12% / 0.08);
+  --shadow-sm: 0px 2px 4px -1px hsl(240 20% 12% / 0.06), 0px 1px 2px -1px hsl(240 20% 12% / 0.10);
+  --shadow: 0px 4px 6px -1px hsl(240 20% 12% / 0.08), 0px 2px 4px -1px hsl(240 20% 12% / 0.06);
+  --shadow-md: 0px 6px 12px -2px hsl(240 20% 12% / 0.10), 0px 3px 6px -2px hsl(240 20% 12% / 0.08);
+  --shadow-lg: 0px 10px 20px -4px hsl(240 20% 12% / 0.12), 0px 4px 8px -2px hsl(240 20% 12% / 0.08);
+  --shadow-xl: 0px 20px 30px -6px hsl(240 20% 12% / 0.15), 0px 8px 16px -4px hsl(240 20% 12% / 0.10);
+  --shadow-2xl: 0px 25px 50px -12px hsl(240 20% 12% / 0.25);
+  --tracking-normal: -0.02em;
+  --spacing: 0.25rem;
+
+  /* Automatically computed borders - intensity can be controlled by the user by the --opaque-button-border-intensity setting */
+
+  /* Fallback for older browsers */
+  --sidebar-primary-border: hsl(var(--sidebar-primary));
+  --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --sidebar-accent-border: hsl(var(--sidebar-accent));
+  --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --primary-border: hsl(var(--primary));
+  --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --secondary-border: hsl(var(--secondary));
+  --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --muted-border: hsl(var(--muted));
+  --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --accent-border: hsl(var(--accent));
+  --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --destructive-border: hsl(var(--destructive));
+  --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+}
+
+/* AI ATENA 브랜드 시스템 - DARK MODE */
+.dark {
+  --button-outline: rgba(255,255,255, .10);
+  --badge-outline: rgba(255,255,255, .05);
+
+  --opaque-button-border-intensity: 9;
+
+  --elevate-1: rgba(255,255,255, .04);
+  --elevate-2: rgba(255,255,255, .09);
+
+  /* 다크 배경: 딥 네이비 계열 */
+  --background: 240 22% 10%;
+
+  --foreground: 0 0% 95%;
+
+  --border: 240 15% 22%;
+
+  --card: 240 20% 14%;
+
+  --card-foreground: 0 0% 95%;
+
+  --card-border: 240 15% 20%;
+
+  /* 사이드바: 더 어두운 네이비 */
+  --sidebar: 240 28% 9%;
+
+  --sidebar-foreground: 0 0% 95%;
+
+  --sidebar-border: 240 20% 16%;
+
+  /* 사이드바 Primary: 오렌지 (동일) */
+  --sidebar-primary: 16 100% 60%;
+
+  --sidebar-primary-foreground: 0 0% 100%;
+
+  /* 사이드바 Accent: 약간 밝은 네이비 */
+  --sidebar-accent: 240 22% 17%;
+
+  --sidebar-accent-foreground: 0 0% 95%;
+
+  --sidebar-ring: 16 100% 60%;
+
+  --popover: 240 20% 16%;
+
+  --popover-foreground: 0 0% 95%;
+
+  --popover-border: 240 15% 22%;
+
+  /* Primary: 오렌지 (다크 모드에서도 동일) */
+  --primary: 16 100% 60%;
+
+  --primary-foreground: 0 0% 100%;
+
+  --secondary: 240 14% 22%;
+
+  --secondary-foreground: 0 0% 95%;
+
+  --muted: 240 14% 20%;
+
+  --muted-foreground: 240 10% 62%;
+
+  /* Accent: 어두운 오렌지 틴트 */
+  --accent: 16 40% 20%;
+
+  --accent-foreground: 0 0% 95%;
+
+  --destructive: 0 75% 58%;
+
+  --destructive-foreground: 0 0% 100%;
+
+  --input: 240 18% 28%;
+  --ring: 16 100% 60%;
+
+  --chart-1: 16 100% 65%;
+  --chart-2: 240 40% 65%;
+  --chart-3: 145 65% 58%;
+  --chart-4: 35 90% 65%;
+  --chart-5: 280 70% 65%;
+
+  --shadow-2xs: 0px 1px 2px 0px hsl(0 0% 0% / 0.20);
+  --shadow-xs: 0px 1px 3px 0px hsl(0 0% 0% / 0.30);
+  --shadow-sm: 0px 2px 4px -1px hsl(0 0% 0% / 0.25), 0px 1px 2px -1px hsl(0 0% 0% / 0.35);
+  --shadow: 0px 4px 6px -1px hsl(0 0% 0% / 0.30), 0px 2px 4px -1px hsl(0 0% 0% / 0.25);
+  --shadow-md: 0px 6px 12px -2px hsl(0 0% 0% / 0.35), 0px 3px 6px -2px hsl(0 0% 0% / 0.30);
+  --shadow-lg: 0px 10px 20px -4px hsl(0 0% 0% / 0.40), 0px 4px 8px -2px hsl(0 0% 0% / 0.30);
+  --shadow-xl: 0px 20px 30px -6px hsl(0 0% 0% / 0.45), 0px 8px 16px -4px hsl(0 0% 0% / 0.35);
+  --shadow-2xl: 0px 25px 50px -12px hsl(0 0% 0% / 0.50);
+
+}
+
+/* 상담 비서 테마 - 차분하고 안정감 있는 청록/회녹색 (Light Mode) */
+:root.counseling-theme {
+  --background: 170 15% 97%;
+  --foreground: 170 20% 18%;
+  --border: 170 12% 85%;
+  --card: 170 18% 98%;
+  --card-foreground: 170 20% 18%;
+  --card-border: 170 10% 88%;
+  --sidebar: 170 12% 95%;
+  --sidebar-foreground: 170 20% 18%;
+  --sidebar-border: 170 10% 86%;
+  --sidebar-primary: 168 45% 42%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 170 15% 90%;
+  --sidebar-accent-foreground: 170 20% 22%;
+  --popover: 170 12% 94%;
+  --popover-foreground: 170 20% 18%;
+  --popover-border: 170 10% 84%;
+  --primary: 168 45% 42%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 170 12% 88%;
+  --secondary-foreground: 170 20% 22%;
+  --muted: 170 10% 90%;
+  --muted-foreground: 170 12% 45%;
+  --accent: 170 15% 88%;
+  --accent-foreground: 170 20% 22%;
+  --input: 170 12% 80%;
+  --ring: 168 45% 42%;
+  --elevate-1: rgba(60, 120, 110, 0.04);
+  --elevate-2: rgba(60, 120, 110, 0.10);
+}
+
+/* 상담 비서 테마 - 차분하고 안정감 있는 청록/회녹색 (Dark Mode) */
+:root.dark.counseling-theme {
+  --background: 170 18% 11%;
+  --foreground: 170 15% 92%;
+  --border: 170 12% 22%;
+  --card: 170 16% 14%;
+  --card-foreground: 170 15% 92%;
+  --card-border: 170 10% 20%;
+  --sidebar: 170 14% 16%;
+  --sidebar-foreground: 170 15% 92%;
+  --sidebar-border: 170 10% 22%;
+  --sidebar-primary: 168 40% 45%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 170 12% 22%;
+  --sidebar-accent-foreground: 170 15% 92%;
+  --popover: 170 14% 18%;
+  --popover-foreground: 170 15% 92%;
+  --popover-border: 170 10% 24%;
+  --primary: 168 40% 45%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 170 12% 24%;
+  --secondary-foreground: 170 15% 92%;
+  --muted: 170 12% 22%;
+  --muted-foreground: 170 10% 58%;
+  --accent: 170 12% 26%;
+  --accent-foreground: 170 15% 92%;
+  --input: 170 12% 28%;
+  --ring: 168 40% 45%;
+  --elevate-1: rgba(100, 180, 170, 0.05);
+  --elevate-2: rgba(100, 180, 170, 0.12);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+}
+
+/**
+ * Using the elevate system.
+ * Automatic contrast adjustment.
+ *
+ * <element className="hover-elevate" />
+ * <element className="active-elevate-2" />
+ *
+ * // Using the tailwind utility when a data attribute is "on"
+ * <element className="toggle-elevate data-[state=on]:toggle-elevated" />
+ * // Or manually controlling the toggle state
+ * <element className="toggle-elevate toggle-elevated" />
+ *
+ * Elevation systems have to handle many states.
+ * - not-hovered, vs. hovered vs. active  (three mutually exclusive states)
+ * - toggled or not
+ * - focused or not (this is not handled with these utilities)
+ *
+ * Even without handling focused or not, this is six possible combinations that
+ * need to be distinguished from eachother visually.
+ */
+@layer utilities {
+
+  /* Hide ugly search cancel button in Chrome until we can style it properly */
+  input[type="search"]::-webkit-search-cancel-button {
+    @apply hidden;
+  }
+
+  /* Placeholder styling for contentEditable div */
+  [contenteditable][data-placeholder]:empty::before {
+    content: attr(data-placeholder);
+    color: hsl(var(--muted-foreground));
+    pointer-events: none;
+  }
+
+  /* .no-default-hover-elevate/no-default-active-elevate is an escape hatch so consumers of
+   * buttons/badges can remove the automatic brightness adjustment on interactions
+   * and program their own. */
+  .no-default-hover-elevate {}
+
+  .no-default-active-elevate {}
+
+
+  /**
+   * Toggleable backgrounds go behind the content. Hoverable/active goes on top.
+   * This way they can stack/compound. Both will overlap the parent's borders!
+   * So borders will be automatically adjusted both on toggle, and hover/active,
+   * and they will be compounded.
+   */
+  .toggle-elevate::before,
+  .toggle-elevate-2::before {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: 0px;
+    /*border-radius: inherit;   match rounded corners */
+    border-radius: inherit;
+    z-index: -1;
+    /* sits behind content but above backdrop */
+  }
+
+  .toggle-elevate.toggle-elevated::before {
+    background-color: var(--elevate-2);
+  }
+
+  /* If there's a 1px border, adjust the inset so that it covers that parent's border */
+  .border.toggle-elevate::before {
+    inset: -1px;
+  }
+
+  /* Does not work on elements with overflow:hidden! */
+  .hover-elevate:not(.no-default-hover-elevate),
+  .active-elevate:not(.no-default-active-elevate),
+  .hover-elevate-2:not(.no-default-hover-elevate),
+  .active-elevate-2:not(.no-default-active-elevate) {
+    position: relative;
+    z-index: 0;
+  }
+
+  .hover-elevate:not(.no-default-hover-elevate)::after,
+  .active-elevate:not(.no-default-active-elevate)::after,
+  .hover-elevate-2:not(.no-default-hover-elevate)::after,
+  .active-elevate-2:not(.no-default-active-elevate)::after {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: 0px;
+    /*border-radius: inherit;   match rounded corners */
+    border-radius: inherit;
+    z-index: 999;
+    /* sits in front of content */
+  }
+
+  .hover-elevate:hover:not(.no-default-hover-elevate)::after,
+  .active-elevate:active:not(.no-default-active-elevate)::after {
+    background-color: var(--elevate-1);
+  }
+
+  .hover-elevate-2:hover:not(.no-default-hover-elevate)::after,
+  .active-elevate-2:active:not(.no-default-active-elevate)::after {
+    background-color: var(--elevate-2);
+  }
+
+  /* If there's a 1px border, adjust the inset so that it covers that parent's border */
+  .border.hover-elevate:not(.no-hover-interaction-elevate)::after,
+  .border.active-elevate:not(.no-active-interaction-elevate)::after,
+  .border.hover-elevate-2:not(.no-hover-interaction-elevate)::after,
+  .border.active-elevate-2:not(.no-active-interaction-elevate)::after,
+  .border.hover-elevate:not(.no-hover-interaction-elevate)::after {
+    inset: -1px;
+  }
+}

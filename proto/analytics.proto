@@ -1,0 +1,84 @@
+syntax = "proto3";
+
+package analytics;
+
+service AnalyticsService {
+  // 데이터셋 분석
+  rpc AnalyzeDataset(DatasetAnalysisRequest) returns (AnalysisResponse);
+  
+  // 배치 분석 (스트리밍 응답)
+  rpc AnalyzeDatasetStream(DatasetAnalysisRequest) returns (stream AnalysisProgress);
+  
+  // 건강검진 분석
+  rpc HealthAnalysis(HealthAnalysisRequest) returns (AnalysisResponse);
+  
+  // 구매 패턴 분석
+  rpc PurchasePatternAnalysis(PurchasePatternRequest) returns (AnalysisResponse);
+  
+  // ML/DL 분석
+  rpc MLAnalysis(MLAnalysisRequest) returns (AnalysisResponse);
+  
+  // NLP 분석
+  rpc NLPAnalysis(NLPAnalysisRequest) returns (AnalysisResponse);
+  
+  // 헬스체크
+  rpc HealthCheck(HealthCheckRequest) returns (HealthCheckResponse);
+}
+
+// 공통 메시지
+message DatasetAnalysisRequest {
+  string dataset_id = 1;
+  string analysis_type = 2;
+  map<string, string> config = 3;
+}
+
+message HealthAnalysisRequest {
+  string dataset_id = 1;
+  string sub_module = 2;  // preprocess_sr, preprocess_national, chi_square, anova, proportion
+  map<string, string> params = 3;
+}
+
+message PurchasePatternRequest {
+  string dataset_id = 1;
+  string analysis_module = 2;  // preprocess, pattern, lead_time, segmentation
+  map<string, string> params = 3;
+}
+
+message MLAnalysisRequest {
+  string dataset_id = 1;
+  string algorithm = 2;  // xgboost, arima, anomaly_detection, cnn_pattern
+  map<string, string> params = 3;
+}
+
+message NLPAnalysisRequest {
+  string dataset_id = 1;
+  string text_column = 2;
+  repeated string analysis_types = 3;  // pos, ner, keywords
+  int32 batch_size = 4;
+}
+
+message AnalysisResponse {
+  bool success = 1;
+  string analysis_type = 2;
+  string result_json = 3;  // JSON 직렬화된 결과
+  string summary = 4;
+  double execution_time_ms = 5;
+  string error = 6;
+}
+
+message AnalysisProgress {
+  int32 progress = 1;  // 0-100
+  string message = 2;
+  string stage = 3;  // loading, analyzing, completed, error
+  string partial_result = 4;
+}
+
+message HealthCheckRequest {}
+
+message HealthCheckResponse {
+  bool healthy = 1;
+  string service = 2;
+  string version = 3;
+  int64 uptime_seconds = 4;
+  bool database_connected = 5;
+}
