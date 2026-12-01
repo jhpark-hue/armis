@@ -1,11 +1,11 @@
-# ARMiS 비상업적 사용 라이선스
+# ARMiS Noncommercial License
 
-저작권자 주식회사 에이아이아테나는 이 저장소의 자체 소스 코드에 대해 비상업적 목적으로 열람, 실행, 복제, 수정 및 재배포를 허용합니다. 비상업적 연구, 교육, 평가 및 개인 학습이 이에 포함됩니다.
+The copyright holder, AI ATENA Co., Ltd. (주식회사 에이아이아테나), grants permission to view, run, copy, modify, and redistribute this repository's original source code for noncommercial purposes. Permitted purposes include noncommercial research, education, evaluation, and personal study.
 
-복제본이나 수정본을 배포할 때는 기존 저작권 고지와 이 라이선스 전문을 함께 제공해야 합니다.
+When distributing copies or modified versions, include the existing copyright notices and the full text of this license.
 
-상업적 목적의 사용, 수정 또는 배포에는 저작권자의 사전 서면 허가가 필요합니다. 유료 제품·서비스에 포함하거나, 수익을 얻는 서비스에서 운영하거나, 영리 사업에 활용하는 경우가 이에 포함됩니다. 상업적 이용은 GitHub 계정 https://github.com/jhpark-hue 에 문의해 주세요.
+Commercial use, modification, or distribution requires prior written permission from the copyright holder. Examples include incorporating the software into a paid product or service, operating it as part of a revenue-generating service, or using it for a for-profit business. For commercial permissions, contact [jhpark-hue](https://github.com/jhpark-hue).
 
-제3자 라이브러리, 글꼴 및 기타 별도 라이선스가 표시된 자료에는 해당 자료의 라이선스가 적용됩니다. 이 문서는 ARMiS의 이름과 로고에 관한 상표 사용 권한을 부여하지 않습니다.
+Third-party libraries, fonts, and other materials with separate licenses are governed by their respective licenses. This license grants no trademark rights to the ARMiS name or logo.
 
-소프트웨어는 관련 법률이 허용하는 범위에서 보증 없이 제공됩니다.
+The software is provided without warranty to the extent permitted by applicable law.
