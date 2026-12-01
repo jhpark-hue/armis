@@ -2,6 +2,8 @@
 
 ARMiS is an AI-powered big data analysis platform that brings data exploration, querying, visualization, and statistical analysis into one workflow. Users can inspect data, ask questions in natural language, and review results in tables and charts.
 
+A typical analysis starts by uploading or selecting a dataset, checking its schema and date coverage, and asking a business question in natural language. ARMiS can present the resulting rows and charts alongside source and quality context. Knowledge retrieval and statistical analysis support related questions when the corresponding services are configured.
+
 ## Features
 
 - Dataset exploration, column and data type inspection, and data quality review
@@ -11,6 +13,8 @@ ARMiS is an AI-powered big data analysis platform that brings data exploration, 
 - Configurable integrations for Ollama, OpenAI-compatible models, Redis, Python statistics services, and SAS
 
 ## Architecture
+
+For implementation details, request flows, and a reproducible dataset walkthrough, see the [architecture and implementation guide](ARCHITECTURE.md).
 
 | Layer | Implementation |
 | --- | --- |
