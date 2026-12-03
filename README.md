@@ -29,6 +29,10 @@ The browser submits an analysis request to Express. The API validates the input,
 
 ## Local setup
 
+See the [local development guide](DEVELOPMENT.md) for a clean checkout, VS Code debugging, environment variables, and troubleshooting.
+
+For a small local workload, start with 4 logical CPU threads, 16 GB RAM, and 25 GB of free SSD space. Local models and larger datasets need additional resources.
+
 Use **Node.js 22.x**, npm, and a **development PostgreSQL** instance with pgvector available. Use Linux or WSL for the full build and server startup. On Windows, the default `reusePort` socket option and the shutdown-signal test have known limitations in the tested configuration.
 
 ```sh
