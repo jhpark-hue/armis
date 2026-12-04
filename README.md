@@ -1,4 +1,16 @@
-# ARMiS
+# ARMiS · AI 기반 빅데이터 분석 플랫폼
+
+ARMiS는 주식회사 에이아이아테나(AI ATENA)의 데이터 분석 프로젝트입니다. 데이터 탐색, 자연어 질의, SQL 생성·검증과 표·차트 시각화를 하나의 흐름으로 연결합니다. 문서 검색과 통계·예측 분석은 해당 연계 서비스를 구성해 활용합니다.
+
+- 데이터셋의 열·자료형·품질 확인
+- 한국어 등 자연어 질문을 활용한 데이터 조회와 분석 결과 확인
+- 검색 근거와 함께 검토하는 문서 질의 및 분석 결과
+
+[AI ATENA 회사 홈페이지](https://www.aiatena.com/) · [공개 프로젝트 소개](https://www.aiatena.com/research/projects/) · [개발 환경 안내](DEVELOPMENT.md)
+
+이용 조건과 상업적 사용 범위는 [LICENSE](LICENSE)를 확인해 주세요.
+
+## English overview
 
 ARMiS is an AI-powered big data analysis platform that brings data exploration, querying, visualization, and statistical analysis into one workflow. Users can inspect data, ask questions in natural language, and review results in tables and charts.
 
